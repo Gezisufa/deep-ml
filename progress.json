@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:34:48.431Z",
+  "generated_at": "2026-12-03T23:04:24.144Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -22,6 +22,17 @@
       "path": "math/0002-multivariate-calculus",
       "first_solved_at": "2026-12-03T22:34:46.879Z",
       "last_pushed_at": "2026-12-03T22:34:46.879Z"
+    },
+    "math:3": {
+      "kind": "math",
+      "id": "3",
+      "title": "Neural Network Derivatives",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/3",
+      "path": "math/0003-neural-network-derivatives",
+      "first_solved_at": "2026-12-03T23:04:23.358Z",
+      "last_pushed_at": "2026-12-03T23:04:23.358Z"
     }
   }
 }
