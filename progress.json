@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:16:10.533Z",
+  "generated_at": "2026-12-04T22:57:24.411Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -166,6 +166,19 @@
       "last_pushed_at": "2026-12-04T22:16:09.960Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:940": {
+      "kind": "problem",
+      "id": "940",
+      "title": "Regex-Based Text Tokenizer",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/940",
+      "path": "problems/0940-regex-based-text-tokenizer",
+      "first_solved_at": "2026-12-04T22:57:23.920Z",
+      "last_pushed_at": "2026-12-04T22:57:23.920Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
