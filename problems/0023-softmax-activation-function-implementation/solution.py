@@ -1,14 +1,15 @@
-import math
+import torch
+import torch.nn.functional as F
 
 def softmax(scores: list[float]) -> list[float]:
-    output = []
-    total_e = 0
-    score_max = max(scores)
-    for score in scores:
-
-        score_e = math.exp(score - score_max)
-        output.append(score_e)
-        total_e += score_e
-
-    return [x / total_e for x in output]
+    """
+    Compute the softmax activation function using PyTorch's built-in API.
+    Input:
+      - scores: list of floats (logits)
+    Returns:
+      - list of floats representing the softmax probabilities.
+    """
     
+    x = torch.tensor(scores, dtype=torch.float32)
+    probabilities = F.softmax(x, dim=0)
+    return probabilities.tolist()
