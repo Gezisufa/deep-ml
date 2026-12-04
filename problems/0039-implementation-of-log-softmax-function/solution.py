@@ -1,16 +1,13 @@
-import numpy as np
-import math
+import torch
+from typing import List
 
-def log_softmax(scores: np.ndarray) -> np.ndarray:
-    
-    output = []
-    total_e = 0
-    max_score = max(scores)
-
-    for score in scores:
-        
-        score_e = math.exp(score - max_score)
-        output.append(score_e)
-        total_e += score_e
-    
-    return [ math.log((x / total_e)) for x in output]
+def log_softmax(scores: List[float]) -> torch.Tensor:
+    """
+    Compute the log-softmax of a 1D list of scores using PyTorch.
+    Args:
+        scores: list of floats
+    Returns:
+        torch.Tensor of log-softmax values
+    """
+    x = torch.tensor(scores, dtype=torch.float32)
+    return torch.log_softmax(x, dim=0)
