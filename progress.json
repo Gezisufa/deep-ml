@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:16:26.010Z",
+  "generated_at": "2026-12-05T20:18:34.971Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -218,6 +218,19 @@
       "last_pushed_at": "2026-12-05T19:16:25.662Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:953": {
+      "kind": "problem",
+      "id": "953",
+      "title": "Calculate Vocabulary Size from Token List",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/953",
+      "path": "problems/0953-calculate-vocabulary-size-from-token-list",
+      "first_solved_at": "2026-12-05T20:18:34.505Z",
+      "last_pushed_at": "2026-12-05T20:18:34.505Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
