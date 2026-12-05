@@ -11,7 +11,7 @@ def replace_pair(sequences, pair, new_id):
         
         while i < len(seq):
 
-            if tuple(seq[i:i+2]) == pair and i+1 <= len(seq):
+            if tuple(seq[i:i+2]) == pair and i+1 < len(seq):
                 out_i.append(new_id)
                 i += 2
             else:
